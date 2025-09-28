@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUCK CHASER VEENU</title>
+    </head>
+<body>
+    <div class="container">
+        <h1>👑 LUCK CHASER VEENU 👑</h1>
+        <div class="profile-image">
+            <img src="your-logo.png" alt="Luck Chaser Veenu Logo">
+        </div>
+
+        <p class="analysis-tag">📢 Free Cricket Analysis 📢</p>
+
+        <ul class="offers">
+            <li>🔥 68/70 Match Pass IPL 2025 🔥</li>
+            <li>🎯 65/70 Toss Pass IPL 2025 🎯</li>
+        </ul>
+
+        <p class="join-text">✔️ Join now for free ✔️</p>
+
+        <a href="https://t.me/+1bW43mzXrqQxNzU1" class="subscribe-button">
+            SUBSCRIBE NOW 🚀
+        </a>
+
+        <p class="disclaimer">Disclaimer: Only for audience age 18+.</p>
+
+    </div>
+    <div class="footer">
+        Advertising by PromoX Agency
+    </div>
+</body>
+</html>
